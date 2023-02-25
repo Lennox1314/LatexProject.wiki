@@ -1,1 +1,1 @@
-![](https://github.com/Lennox1314/LatexProject/tree/master/Docs/images/actor-use-case.png)
+![Use Case 1](https://github.com/Lennox1314/LatexProject/tree/master/Docs/images/actor-use-case.png)
