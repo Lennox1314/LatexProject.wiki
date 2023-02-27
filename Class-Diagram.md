@@ -1,0 +1,1 @@
+![ClassDiagram](https://github.com/Lennox1314/LatexProject/blob/master/Docs/images/ClassDiagram.png)
